@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 418 436" width="418" height="436" role="img" aria-labelledby="title description">
+<title id="title">TraceGraph</title>
+<desc id="description">Search incident reports by date and cite the exact version.</desc>
+<!-- Brand icons from Simple Icons, https://simpleicons.org/ -->
+<style>
+text {font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+@keyframes type {
+  0%,48% {transform:translateX(0)}
+  52%,55% {transform:translateX(-209px)}
+  74%,100% {transform:translateX(0)}
+}
+@keyframes blink {0%,45% {opacity:1} 55%,100% {opacity:0}}
+@keyframes strike { 0%,48%,82%,100% {transform:scaleX(1)} 52%,75% {transform:scaleX(0)} }
+@keyframes mark { 0%,48%,93%,100% {transform:scaleX(1)} 52%,83% {transform:scaleX(0)} }
+@keyframes focus { 0%,100% {fill:#ffcbad} 23%,70% {fill:#f4eee6} }
+@keyframes glint { 0%,55% {fill:#f4eee6} 61%,74% {fill:#ffcbad} 80%,100% {fill:#f4eee6} }
+.typing {animation:type 9s steps(23,end) infinite}
+.caret {animation:blink 1.1s step-end infinite}
+.strike,.highlight {transform-box:fill-box;transform-origin:left center}
+.strike {animation:strike 9s ease-in-out infinite}
+.highlight {animation:mark 9s ease-in-out infinite}
+.focus {animation:focus 8s ease-in-out infinite}
+.glint {animation:glint 8s ease-in-out infinite}
+@media (prefers-reduced-motion: reduce) {
+  * {animation:none !important}
+  .caret,.sweep {display:none}
+}
+</style>
+<rect x="0" y="0" width="418" height="376" rx="14" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.6"/>
+<defs><clipPath id="cover"><rect x="8" y="8" width="402" height="262" rx="10"/></clipPath><clipPath id="question"><rect x="36" y="46" width="347" height="220"/></clipPath></defs>
+<g clip-path="url(#cover)">
+<rect x="8" y="8" width="402" height="262" rx="10" fill="#ff6c32" />
+<rect x="24" y="35" width="359" height="285" rx="13" fill="#ffdac5" transform="rotate(-1.6 24 35)"/>
+<rect x="24" y="35" width="370" height="275" rx="13" fill="#fffcf7" />
+<g clip-path="url(#question)">
+<path d="M43 91H375 M43 135H375 M43 179H375 M43 223H375 M43 267H375" fill="none" stroke="#ebe1d5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="43" y="79" font-size="18.7" font-weight="700" fill="#201c18" letter-spacing="-0.184" text-anchor="start" textLength="320" lengthAdjust="spacingAndGlyphs">Which release came before the errors?</text>
+<g class="typing">
+<rect x="366" y="55" width="277" height="32" rx="0" fill="#fffcf7" class="sweep"/>
+<rect x="367" y="57" width="2.6" height="27" rx="1.3" fill="#fc6029" class="caret"/>
+</g>
+<text x="43" y="123" font-size="19" font-weight="500" fill="#726659" letter-spacing="-0.138" text-anchor="start" >Initial report</text>
+<text x="369" y="123" font-size="20" font-weight="600" fill="#726659" letter-spacing="-0.138" text-anchor="end" >rel-311</text>
+<path d="M300 119l73 -6" fill="none" stroke="#fc6029" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" class="strike"/>
+<text x="43" y="167" font-size="19" font-weight="600" fill="#201c18" letter-spacing="-0.184" text-anchor="start" >Corrected report</text>
+<rect x="294" y="144" width="81" height="31" rx="6" fill="#ffd3b7" class="highlight"/>
+<text x="365" y="167" font-size="20" font-weight="700" fill="#201c18" letter-spacing="-0.161" text-anchor="end" >rel-411</text>
+<g transform="translate(44 195)">
+<path d="M1 1H11L16 6V19H1Z M11 1V6H16 M5 10H12 M5 14H10" fill="none" stroke="#726659" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="69" y="211" font-size="17" font-weight="500" fill="#726659" letter-spacing="-0.115" text-anchor="start" >payments.incident  ·  line 3</text>
+</g></g>
+<rect x="18" y="284" width="26" height="26" rx="5.7" fill="#3273a8" />
+<path transform="translate(22.42 288.42) scale(0.71500)" fill="#fff" d="M11.858 0c-.978.005-1.913.088-2.736.234C6.7.662 6.26 1.558 6.26 3.21v2.182h5.725v.727H4.111c-1.664 0-3.121 1-3.577 2.903-.526 2.181-.549 3.542 0 5.82.407 1.694 1.379 2.902 3.043 2.902h1.969v-2.616c0-1.89 1.635-3.557 3.576-3.557h5.72c1.591 0 2.862-1.31 2.862-2.91v-5.45c0-1.553-1.309-2.718-2.863-2.977A18 18 0 0 0 11.858 0M8.762 1.755c.591 0 1.074.491 1.074 1.095 0 .601-.483 1.087-1.074 1.087A1.08 1.08 0 0 1 7.688 2.85c0-.604.48-1.095 1.074-1.095m9.656 4.364v2.543c0 1.971-1.671 3.63-3.577 3.63H9.122c-1.566 0-2.862 1.34-2.862 2.91v5.452c0 1.551 1.349 2.464 2.862 2.91 1.813.532 3.55.628 5.72 0 1.44-.418 2.862-1.258 2.862-2.91V18.47h-5.719v-.727h8.582c1.664 0 2.284-1.16 2.862-2.903.598-1.793.573-3.518 0-5.819-.41-1.656-1.196-2.903-2.862-2.903zm-3.216 13.807a1.08 1.08 0 0 1 1.074 1.088c0 .604-.48 1.094-1.074 1.094-.592 0-1.075-.49-1.075-1.094 0-.601.483-1.088 1.075-1.088"/>
+<text x="54" y="304" font-size="21" font-weight="700" fill="#19212c" letter-spacing="-0.276" text-anchor="start" >tracegraph</text>
+<text x="18" y="334" font-size="16" font-weight="400" fill="#505d6f" letter-spacing="-0.0736" text-anchor="start" >Search incident reports by date and cite the</text>
+<text x="18" y="355" font-size="16" font-weight="400" fill="#505d6f" letter-spacing="-0.0736" text-anchor="start" >exact version.</text>
+<rect x="0" y="392" width="418" height="44" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.6"/>
+<path transform="translate(140 405) scale(0.75000)" fill="#19212c" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+<text x="167" y="420" font-size="15.5" font-weight="650" fill="#19212c" letter-spacing="-0.1288" text-anchor="start" >View on GitHub</text>
+</svg>

@@ -60,6 +60,28 @@ Currently looking for **SDE opportunities** and **AI/ML roles**.
 
 </div>
 
+## Projects
+
+<p align="center">
+  <a href="https://github.com/sunnnyyx/tracegraph"><picture>
+    <source media="(max-width: 560px) and (prefers-color-scheme: light)" srcset="./assets/projects/tracegraph-mobile-light.svg" />
+    <source media="(max-width: 560px)" srcset="./assets/projects/tracegraph-mobile-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/projects/tracegraph-light.svg" />
+    <img src="./assets/projects/tracegraph-dark.svg" width="100%" align="top" alt="TraceGraph on GitHub. Search incident reports by date and cite the exact version." />
+  </picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/sunnnyyx/reliable-webhook-delivery"><picture>
+    <source media="(prefers-color-scheme: light)" srcset="./assets/projects/relayforge-light.svg" />
+    <img src="./assets/projects/relayforge-dark.svg" width="418" align="top" alt="RelayForge on GitHub. Sign webhooks, retry failed deliveries and track every attempt." />
+  </picture></a>
+  <a href="https://github.com/sunnnyyx/IntelliDoc"><picture>
+    <source media="(prefers-color-scheme: light)" srcset="./assets/projects/intellidoc-light.svg" />
+    <img src="./assets/projects/intellidoc-dark.svg" width="418" align="top" alt="IntelliDoc on GitHub. Turn PDFs into outlines and find sections relevant to your task, all offline." />
+  </picture></a>
+</p>
+
 ## Achievements
 
 - **Finalist**, AWS Hackathon
