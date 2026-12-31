@@ -62,14 +62,7 @@ Currently looking for **SDE opportunities** and **AI/ML roles**.
 
 ## Projects
 
-<p align="center">
-  <a href="https://github.com/sunnnyyx/tracegraph"><picture>
-    <source media="(max-width: 560px) and (prefers-color-scheme: light)" srcset="./assets/projects/tracegraph-mobile-light.svg" />
-    <source media="(max-width: 560px)" srcset="./assets/projects/tracegraph-mobile-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/projects/tracegraph-light.svg" />
-    <img src="./assets/projects/tracegraph-dark.svg" width="100%" align="top" alt="TraceGraph on GitHub. Search incident reports by date and cite the exact version." />
-  </picture></a>
-</p>
+
 
 <p align="center">
   <a href="https://github.com/sunnnyyx/reliable-webhook-delivery"><picture>
