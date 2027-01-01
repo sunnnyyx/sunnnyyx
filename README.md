@@ -50,16 +50,9 @@ Currently looking for **SDE opportunities** and **AI/ML roles**.
 
 
 
-<br /><br />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sunnnyyx/sunnnyyx/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sunnnyyx/sunnnyyx/output/github-snake.svg" />
-  <img width="100%" alt="Snake eating my GitHub contributions" src="https://raw.githubusercontent.com/sunnnyyx/sunnnyyx/output/github-snake.svg" />
-</picture>
-
-</div>
-
+<p>
+  <a href="https://github.com/sunnnyyx"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=sunnnyyx&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=sunnnyyx&amp;skin=blueprint-cad&amp;mode=light" alt="sunnnyyx's contribution space shooter" width="100%"></picture></a>
+</p>
 ## Projects
 
 
