@@ -1,11 +1,13 @@
 <div align="center">
+  <img src="https://www.gitskins.com/readme-assets/resume-wave.svg" width="100%" alt="" />
+  <h1>Sunny Chaudhary</h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=21&amp;duration=3800&amp;pause=2200&amp;color=D8B4FE&amp;center=true&amp;vCenter=true&amp;repeat=true&amp;width=760&amp;height=60&amp;lines=just+seeing+what+I+can+build." />
+    <img width="100%" alt="just seeing what I can build." src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=21&amp;duration=3800&amp;pause=2200&amp;color=663399&amp;center=true&amp;vCenter=true&amp;repeat=true&amp;width=760&amp;height=60&amp;lines=just+seeing+what+I+can+build." />
+  </picture>
 
-<img width="100%" alt="Sunny Chaudhary" src="https://capsule-render.vercel.app/api?type=waving&color=0:071A18,50:164E46,100:0B2420&height=220&section=header&text=Sunny%20Chaudhary&fontSize=52&fontColor=A7F3D0&fontAlignY=45&animation=fadeIn" />
-
-<img width="100%" alt="just seeing what I can build." src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=21&duration=3800&pause=2200&color=34D399&center=true&vCenter=true&repeat=true&width=760&height=60&lines=just+seeing+what+I+can+build." />
-
-[![GitHub](https://img.shields.io/badge/GitHub-16332D?style=for-the-badge&logo=github&logoColor=A7F3D0)](https://github.com/sunnnyyx)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-047857?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/sunnychaudhary07/)
+[![GitHub](https://img.shields.io/badge/GitHub-663399?style=for-the-badge&logo=github&logoColor=E9D5FF)](https://github.com/sunnnyyx)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-663399?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/sunnychaudhary07/)
 
 </div>
 
@@ -24,38 +26,38 @@ Currently looking for **SDE opportunities** and **AI/ML roles**.
 
 <h3>AI & retrieval</h3>
 
-![RAG](https://img.shields.io/badge/RAG-16332D?style=flat-square&labelColor=16332D)
-![LLMs](https://img.shields.io/badge/LLMs-16332D?style=flat-square)
-![Sentence Transformers](https://img.shields.io/badge/Sentence_Transformers-047857?style=flat-square)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-16332D?style=flat-square)
-![FAISS](https://img.shields.io/badge/FAISS-16332D?style=flat-square)
-![Gemini](https://img.shields.io/badge/Gemini-047857?style=flat-square)
-![Groq](https://img.shields.io/badge/Groq-16332D?style=flat-square)
-![OpenRouter](https://img.shields.io/badge/OpenRouter-16332D?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-663399?style=flat-square&labelColor=663399)
+![LLMs](https://img.shields.io/badge/LLMs-663399?style=flat-square)
+![Sentence Transformers](https://img.shields.io/badge/Sentence_Transformers-663399?style=flat-square)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-663399?style=flat-square)
+![FAISS](https://img.shields.io/badge/FAISS-663399?style=flat-square)
+![Gemini](https://img.shields.io/badge/Gemini-663399?style=flat-square)
+![Groq](https://img.shields.io/badge/Groq-663399?style=flat-square)
+![OpenRouter](https://img.shields.io/badge/OpenRouter-663399?style=flat-square)
 
 <h3>Web & backend</h3>
 <img src="https://skillicons.dev/icons?i=fastapi,react,nextjs,nodejs,tailwind,html,css&theme=dark&perline=7" alt="FastAPI, React, Next.js, Node.js, Tailwind CSS, HTML, CSS" />
 
-![REST APIs](https://img.shields.io/badge/REST_APIs-047857?style=flat-square)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-16332D?style=flat-square)
-![Pydantic](https://img.shields.io/badge/Pydantic-16332D?style=flat-square)
+![REST APIs](https://img.shields.io/badge/REST_APIs-663399?style=flat-square)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-663399?style=flat-square)
+![Pydantic](https://img.shields.io/badge/Pydantic-663399?style=flat-square)
 
 <h3>Databases, deployment & tools</h3>
 <img src="https://skillicons.dev/icons?i=postgres,mysql,docker,aws,vercel,git,github&theme=dark&perline=7" alt="PostgreSQL, MySQL, Docker, AWS, Vercel, Git, GitHub" />
 
-![Render](https://img.shields.io/badge/Render-16332D?style=flat-square&logo=render&logoColor=A7F3D0)
-![Neon](https://img.shields.io/badge/Neon-16332D?style=flat-square)
+![Render](https://img.shields.io/badge/Render-663399?style=flat-square&logo=render&logoColor=E9D5FF)
+![Neon](https://img.shields.io/badge/Neon-663399?style=flat-square)
 
 </div>
 
-
-
 <p>
-  <a href="https://github.com/sunnnyyx"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=sunnnyyx&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=sunnnyyx&amp;skin=blueprint-cad&amp;mode=light" alt="sunnnyyx's contribution space shooter" width="100%"></picture></a>
+  <a href="https://github.com/sunnnyyx"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=sunnnyyx&amp;skin=blueprint-cad&amp;mode=dark" />
+    <img src="https://www.gitskins.com/api/section/skin-activity?username=sunnnyyx&amp;skin=blueprint-cad&amp;mode=light" alt="sunnnyyx's contribution space shooter" width="100%" />
+  </picture></a>
 </p>
+
 ## Projects
-
-
 
 <p align="center">
   <a href="https://fraudops-review-lab.personal-2247.chatgpt.site/"><picture>
@@ -78,8 +80,8 @@ Currently looking for **SDE opportunities** and **AI/ML roles**.
 
 <br />
 
-[![Let's connect](https://img.shields.io/badge/LET'S_CONNECT-LinkedIn-047857?style=for-the-badge&labelColor=16332D)](https://www.linkedin.com/in/sunnychaudhary07/)
+[![Let's connect](https://img.shields.io/badge/LET'S_CONNECT-LinkedIn-663399?style=for-the-badge&labelColor=381F54)](https://www.linkedin.com/in/sunnychaudhary07/)
 
-<img width="100%" alt="Footer wave" src="https://capsule-render.vercel.app/api?type=waving&color=0:071A18,50:164E46,100:0B2420&height=120&section=footer" />
+<img src="https://www.gitskins.com/readme-assets/resume-wave-footer.svg" width="100%" alt="" />
 
 </div>
